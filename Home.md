@@ -9,4 +9,4 @@ Eclipse Kapua&trade; is made up of a relatively long list of sub-projects. For t
 3. Select the item "Project Presentation"
 4. Click on "Hierarchical"
 
-The items in the tab will then perfectly reflect the maven structure. For more information see this [post](https://waynebeaton.wordpress.com/2015/03/11/nestedhierarchical-view-of-projects/).
+The items in the tab will then perfectly reflect the maven structure. For more information see this [link](https://www.eclipse.org/eclipse/news/4.5/M5/).
