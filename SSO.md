@@ -30,9 +30,22 @@ In order to setup OpenID Connect on Kapua Console you will need to setup an Open
 
     Since Keycloak will handle the user authentication in a Single Sign On, it will be the one to know about user identities that are entitled to log in the Kapua Console. Even if you can use the same admin user we just created for the Keycloak Administration Console to log in the Kapua Console, different users should be configured to access the Kapua Console via Keycloak. To do so, just click on the "Users" section on the left menu of the Keycloak Administration Console, then click on "Add user" in the top right corner of the Users table
 
-## Setting up the Kapua Console
+## Setting up the Kapua GWT Console
 
-First of all, make sure that the Kapua Console is compiled and ready to run by reading its [README](https://github.com/eclipse/kapua/blob/develop/console-v2/ui/README.md). Before starting it, open the `console-v2/ui/src/kapua-console.config.json`. Here you have to configure the following fields:
+In order to configure the Kapua GWT console you need to check, and edit if needed, some of the parameters in the file `console/src/main/resources/console-setting.properties`. These values are:
+
+- `site.home.uri`: The url of the Kapua Console Homepage, that will be the final redirection location after a successful token exchange. *Default value*: http://localhost:8889/console.jsp?gwt.codesvr=127.0.0.1:9997
+- `sso.enabled`: Whether to enable or not the SSO Login button. *Default value*: true
+- `sso.openid.server.endpoint.auth`: The OpenID Connect Authorization Endpoint. *Default value*: http://localhost:9090/auth/realms/master/protocol/openid-connect/auth
+- `sso.openid.server.endpoint.token`: The OpendID Connect Token Endpoint. *Default value*: http://localhost:9090/auth/realms/master/protocol/openid-connect/token
+- `sso.openid.client.id`: The OpenID Connect application name. *Default value*: console
+- `sso.openid.redirect.uri`: The location of the page who will receive the OpenID Connect Authorization Code and will exchange it for an OpenID Connect Access Token. *Default value*: http://localhost:8889/sso/callback
+
+After changing any of these values, the Kapua GWT Console should be restarted.
+
+## Setting up the Kapua Patternfly Console
+
+First of all, make sure that the Kapua Patternfly Console is compiled and ready to run by reading its [README](https://github.com/eclipse/kapua/blob/develop/console-v2/ui/README.md). Before starting it, open the `console-v2/ui/src/kapua-console.config.json`. Here you have to configure the following fields:
 
 - `oauth.currentIdentityProvider`: The name of the configuration section to be used
 - `oauth.customIdentityProviders.[sectionName]`: The beginning of a new configuration section. the `oauth.currentIdentityProvider` must be equal to one of these keys.
