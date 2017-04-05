@@ -144,6 +144,8 @@ If it fails try the other decoder (just in case...)
 If it fails wrap the binary payload as the body of an Java Kura Payload [2]
 
 [1] https://github.com/eclipse/kura/blob/KURA_2.1.0_RELEASE/kura/org.eclipse.kura.core.cloud/src/main/protobuf/kurapayload.proto
+
 [2] https://github.com/eclipse/kura/blob/KURA_2.1.0_RELEASE/kura/org.eclipse.kura.api/src/main/java/org/eclipse/kura/message/KuraPayload.java
+
 [3]
 http://ubjson.org
