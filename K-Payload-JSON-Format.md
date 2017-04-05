@@ -1,11 +1,8 @@
 # K-Payload JSON format
 
-Eclipse Kura uses MQTT as message protocol. Within a message, the payload is encoded using Google Protobuf which guarantees efficiency
-and a strong type system [1]. However, since the Protobuf format is inconvenient to consume in some use cases, we would
-like to support also JSON as a possible encoding for a Kura message payload .
+Eclipse Kura uses MQTT as message protocol. Within a message, the payload is encoded using Google Protobuf which guarantees efficiency and a strong type system [1]. However, since the Protobuf format is inconvenient to consume in some use cases, we would like to support also JSON as a possible encoding for a Kura message payload .
 
-JSON encoded messages can greatly ease the integration with third party systems since JSON is largely adopted in the community.
-However, JSON is coarsely typed compared to what is needed by Kura and Kapua so the way the JSON encoding is structured makes difference.
+JSON encoded messages can greatly ease the integration with third party systems since JSON is largely adopted in the community. However, JSON is coarsely typed compared to what is needed by Kura and Kapua so the way the JSON encoding is structured makes difference.
 
 In JavaScript (and JSON) the Number type can represent any numeric value, while in many communication protocols numeric types exist to describe different sizes and types of numeric values; this allows the runtime to handle numeric operations more efficiently.
 
@@ -15,8 +12,7 @@ Due to these considerations we would like to support two JSON encodings:
 * "Typed" JSON encoding
 * "Simple" JSON encoding
 
-The first, inspired by the binary JSON standard [3], can be used for every use case and will also be the only JSON encoding supported for Kura-Kapua
-interactions.
+The first, inspired by the binary JSON standard [3], can be used for every use case and will also be the only JSON encoding supported for Kura-Kapua communications.
 
 The latter can be used by a Kura gateway to send messages to third-party solutions from a Kura gateway.
 
@@ -51,9 +47,7 @@ The following is an example of how a JSON payload will be structured:
 }
 ```
 
-The strongly typed section of the message deals with the metrics. Each metric value needs to be annotated with a type qualifier.
-As a consequence the metric itself is represented as an object. The key-value pair inside carries the type and the value of the
-metric in a compact format thus containing the same information encoded in a protobuf payload.
+The strongly typed section of the message deals with the metrics. Each metric value needs to be annotated with a type qualifier. As a consequence the metric itself is represented as an object. The key-value pair inside carries the type and the value of the metric in a compact format thus containing the same information encoded in a protobuf payload.
 
 Timestamps (like "sentOn") are expressed in milliseconds, byte arrays (like "rawBuffer" or "body") are encoded as base64 strings.
 
@@ -88,8 +82,7 @@ The equivalent representation in xml will be the following:
 
 ## Simple JSON Encoding
 
-In this version the information of the types is removed. Clients which receive these messages
-either has an a-priori knowledge of the data sent or can make a best-effort decoding.
+In this version the information of the types is removed. Clients which receive these messages either has an a-priori knowledge of the data sent or can make a best-effort decoding.
 
 The following is an example of how a JSON payload could be structured:
 
@@ -123,8 +116,7 @@ The following is an example of how a JSON payload could be structured:
 ## Kura-Kapua Communication
 
 ### Publish (Kura):
-Always encode the payload (including lifecycle messages) accordingly to the "preferred" KuraPayload protobuf/JSON encoding
-(a configuration property of the Kura CloudService).
+Always encode the payload (including lifecycle messages) accordingly to the "preferred" KuraPayload protobuf/JSON encoding (a configuration property of the Kura CloudService).
 Add a new metric to the Birth Certificate to indicate the preferred KuraPayload protobuf/JSON encoding
 
 ### Publish (Kapua):
