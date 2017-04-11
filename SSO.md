@@ -40,6 +40,7 @@ In order to configure the Kapua GWT console you need to check, and edit if neede
 - `sso.openid.server.endpoint.token`: The OpendID Connect Token Endpoint. *Default value*: http://localhost:9090/auth/realms/master/protocol/openid-connect/token
 - `sso.openid.client.id`: The OpenID Connect application name. *Default value*: console
 - `sso.openid.redirect.uri`: The location of the page who will receive the OpenID Connect Authorization Code and will exchange it for an OpenID Connect Access Token. *Default value*: http://localhost:8889/sso/callback
+- `authentication.credential.jwt.issuer.allowed`: The location of allowed issuers. *Default value*: http://localhost:9090/auth/realms/master
 
 After changing any of these values, the Kapua GWT Console should be restarted.
 
