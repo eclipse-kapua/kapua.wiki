@@ -24,7 +24,7 @@ In order to setup OpenID Connect on Kapua Console you will need to setup an Open
 
 4. Configuring the Keycloak application
 
-    Now that the application has been created there are a lot more parameters that can be configured. However you only have to make sure to keep ON the Enabled switch and the Standard Flow Enabled switch; additionally, enter `http://localhost:3000` (or the address where you will run the Kapua Console if different) in the Valid Redirect URIs field.
+    Now that the application has been created there are a lot more parameters that can be configured. However you only have to make sure to keep ON the Enabled switch and the Standard Flow Enabled switch; additionally, enter `http://localhost:3000` (or the address where you will run the Kapua Console if different) in the Valid Redirect URIs field. Set the "Access Type" to "public".
 
 5. (Optional) Create a Keycloak user
 
