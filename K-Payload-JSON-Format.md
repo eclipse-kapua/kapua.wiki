@@ -1,10 +1,5 @@
 # K-Payload JSON format
 
-<div class="info">
-    <p class="first admonition-title">Info</p>
-    <p class="last">don't do this</p>
-</div>
-
 Eclipse Kura uses MQTT as message protocol. Within a message, the payload is encoded using Google Protobuf which guarantees efficiency and a strong type system [1]. However, since the Protobuf format is inconvenient to consume in some use cases, we would like to support also JSON as a possible encoding for a Kura message payload .
 
 JSON encoded messages can greatly ease the integration with third party systems since JSON is largely adopted in the community. However, JSON is coarsely typed compared to what is needed by Kura and Kapua so the way the JSON encoding is structured makes difference.
