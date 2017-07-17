@@ -1,3 +1,9 @@
+---
+
+**Note:** This guide is mostly outdated. Please have a look at the Developer Guide instead – http://download.eclipse.org/kapua/docs/develop/developer-guide/en/sso.html
+
+---
+
 # OpenID Connect SSO setup
 
 In order to setup OpenID Connect on Kapua Console you will need to setup an OpenID Connect Identity Provider, i.e. an authentication server who will contain the user authentication informations, and configure the new Kapua Console (console-v2) to use said server as an identity provider. In this page we'll go through both tasks using Keycloak as a reference for the Indentity Provider server.
