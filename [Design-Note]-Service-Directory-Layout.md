@@ -40,7 +40,7 @@ kapua/services
   * [service-name]-api
   * [service-name]-internal
 
-### Example Services Directory Proposed Layout
+### Example Service Directory Proposed Layout
 kapua/services
 * account-service
   * account-service-api
