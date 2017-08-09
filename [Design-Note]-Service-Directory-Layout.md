@@ -36,9 +36,9 @@ kapua
 
 ## Service Directory Proposed Layout
 kapua/services
-* <service-name>
-  * <service-name>-api
-  * <service-name>-internal
+* [service-name]
+  * [service-name]-api
+  * [service-name]-internal
 
 ### Example Services Directory Proposed Layout
 kapua/services
