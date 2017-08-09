@@ -1,3 +1,6 @@
+The goal of this design note is to propose an alternative directory layout for the Kapua source code repository.
+The new layout recognizes the 8 micro services that Kapua is currently organized as and creates a separate self-contained  directory for each of those. Also, share library code is organized under a single lib directory.
+
 ## Root Directory Proposed Layout
 kapua
 * lib
