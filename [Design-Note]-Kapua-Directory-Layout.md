@@ -3,7 +3,7 @@ The new layout recognizes the 8 micro services that Kapua is currently organized
 
 ## Root Directory Proposed Layout
 kapua
-* libs
+* lib
   * service-api
   * locator
   * commons
