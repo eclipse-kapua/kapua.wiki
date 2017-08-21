@@ -1,5 +1,5 @@
 ## Backlog
-* [Kapua Backlog]()
+* [Kapua Backlog](https://docs.google.com/spreadsheets/d/1UNJjt8_VUFXTcdIG4wmTAYezQQTgV91Xbdsy4qapjww/edit#gid=538996626)
 
 ## Design Notes: Service Events
 * [Functional Proposal](https://docs.google.com/document/d/1grD3MTq5056kyQnanZ7C8O_Rd0CXMJZ_aC1CL60DU0U/edit)
